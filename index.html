@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek Karanggintung</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                container: {
+                    center: true,
+                    padding: {
+                        DEFAULT: "1rem",
+                        lg: "135px"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Header -->
+    <section class="w-full bg-[#c40202] h-screen">
+        <div class="flex flex-col container h-full">
+            <!-- Navbar -->
+            <div class="flex flex-row justify-between pt-[58px]">
+                <span class="flex flex-row font-bold">RA</span>
+                <img src="img/menu.svg" class="w-[24px] cursor-pointer" />
+            </div>
+            <!-- End Navbar -->
+
+            <!-- Introduction -->
+            <div class="flex grow flex-row">
+                <!-- Left Side -->
+                <div class="flex flex-col justify-center lg:w-1/2 w-full">
+                    <p class="text-[40px] lg:text-[85px] leading-tight font-medium">
+                        Ayam Geprek <br />
+                        Karanggintung
+                    </p>
+                    <p class="text-[24px] mt-[40px]">
+                        DOKTOR SPESIALIS AYAM GEPREK.
+                        Karanggintung, Sumbang, Banyumas
+                    </p>
+
+                    <div class="inline-flex mt-[100px] space-x-[24px]">
+                        <button
+                            class="px-[16px] py-[8px] lg:text-[24px] lg:py-[12px] lg:px-[40px] bg-black rounded-full text-white hover:shadow-lg">Pesanan</button>
+                        <button
+                            class="px-[16px] py-[8px] lg:text-[24px] lg:py-[12px] lg:px-[40px] border-2 border-black rounded-full hover:shadow-lg">Menu</button>
+                    </div>
+                    <div class="inline-flex space-x-[24px] mt-[100px]">
+                        <img src="img/icons8-facebook.svg" class="w-[24px]"/>
+                        <img src="img/icons8-twitter.svg" class="w-[24px]"/>
+                        <img src="img/icons8-instagram.svg" class="w-[24px]"/>
+                        <img src="img/icons8-medium-monogram.svg" class="w-[24px]"/>
+                    </div>
+                </div>
+
+                <!-- Right Side -->
+                <div class="hidden lg:grid w-1/2">
+                    <img src="img/illustration.png" class="w-5/6 place-self-end -translate-y-6" />
+                </div>
+            </div>
+            <!-- End Introduction -->
+        </div>
+    </section>
+    <!-- End Header -->
+
+
+    <!-- Portofolio -->
+    <section class="w-full container mt-[100px]">
+        <p class="text-[50px] font-bold">Partnership</p>
+        <p>Ayam Geprek Karanggintung telah bekerja bersama dengan brand dibawah.</p>
+        
+        <div class="grid grid-cols-3 lg:grid-cols-5 items-center gap-[60px] mt-[40px]">
+            <img src="img/telkom.png"/>
+            <img src="img/tokopedia.png"/>
+            <img src="img/shopee.png"/>
+            <img src="img/gojek.png"/>
+        </div>
+
+        <div class="inline-flex space-x-[24px] mt-[80px] text-[20px] text-neutral-500 truncate">
+            <span class="text-neutral-900 font-bold">Menu</span>
+            <span>Sejarah</span>
+            <span>Lokasi</span>
+            <span>Resep</span>
+            <span>Partnership</span>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-[40px] mt-[20px]">
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+            <div class="aspect-square bg-zinc-100 rounded-xl"></div>
+        </div>
+    </section>
+    <!-- End Portofolio -->
+
+    <div class="border border-neutral-500 w-1/3 container my-[200px]"></div>
+
+    <!-- Collaborate -->
+    <section class="text-center">
+        <p class="text-[50px]">Ingin partnership?</p>
+        <p class="text-[24px]">Kirim kami pesan di WA atau Email kita.</p>
+        <div class="mt-[50px]">
+            <button
+            class="text-[24px] py-[12px] px-[40px] bg-black rounded-full text-white hover:shadow-lg">CONTACT</button>
+       
+        </div>
+    </section>
+    <!-- End Collaborate -->
+
+    <!-- Footer -->
+    <footer class="border-t bg-zinc-100 mt-[100px]">
+        <div class="grid grid-cols-4 container py-[50px]">
+            <div class="flex flex-col">
+                <div class="w-[100px] h-[100px] bg-zinc-200 border-2 border-zinc-300 rounded-lg"></div>
+                <div class="inline-flex space-x-[24px] mt-[24px] opacity-50">
+                    <img src="img/icons8-facebook.svg" class="w-[24px]"/>
+                    <img src="img/icons8-twitter.svg" class="w-[24px]"/>
+                    <img src="img/icons8-instagram.svg" class="w-[24px]"/>
+                    <img src="img/icons8-medium-monogram.svg" class="w-[24px]"/>
+                </div>
+                <p class="mt-[12px] text-sm text-neutral-500">2025 AGK. All rights reserved</p>
+            </div>
+            <div class="flex flex-col space-y-4 text-zinc-500">
+                <a href="#">About us</a>
+                <a href="#">Contact</a>
+                <a href="#">Testimoni</a>
+            </div>
+            <div class="flex flex-col space-y-4 text-zinc-500">
+                <a href="#">Portofolio</a>
+                <a href="#">Store</a>
+                <a href="#">Merchandise</a>
+            </div>
+            <div class="flex flex-col space-y-4 text-zinc-500">
+                <a href="#">Contact</a>
+                <a href="#" class="mt-[24px] font-bold text-black">📞 +62 8123456789</a>
+                <a href="#" class="font-bold text-black">✉️ ayamgeprekkaranggintung@gmail.com</a>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
